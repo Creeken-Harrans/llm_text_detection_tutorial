@@ -1,13 +1,11 @@
 {
-  "python.defaultInterpreterPath": "/home/Creeken/miniconda3/envs/pytorch/bin/python3.11",
   "python.analysis.extraPaths": [
     "${workspaceFolder}"
   ],
   "python.analysis.typeCheckingMode": "basic",
   "python.analysis.autoImportCompletions": true,
   "python.analysis.diagnosticMode": "workspace",
-  "python.envFile": "${workspaceFolder}/.env",
-  "python.terminal.activateEnvironment": false,
+  "python.terminal.activateEnvironment": true,
   "python.testing.pytestEnabled": false,
   "python.testing.unittestEnabled": false,
   "files.exclude": {

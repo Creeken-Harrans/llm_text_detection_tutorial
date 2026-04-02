@@ -2,8 +2,6 @@
   "include": [
     "src"
   ],
-  "venvPath": "/home/Creeken/miniconda3/envs",
-  "venv": "pytorch",
   "pythonVersion": "3.11",
   "executionEnvironments": [
     {
